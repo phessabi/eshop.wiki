@@ -9,7 +9,9 @@ Eshop is a world-tier, multidimensional, e-commerce website. Some extraterrestri
 ## What services does Eshop provide?
 
 + Eshop has support for customers and vendors to sign in and have their details stored in their profile to make transactions and deliveries easy and simple. You can freely sign up on the [website](http://194.5.192.129:4200/auth/sign-up) for the service and access these features without any particular requirements.
+
 + Eshop provides advertising and campaigns for vendors to expand their name and become more recognized.
+
 + We will include personalized smart suggestions and search results in the near future.
 
 ## What features do users have?
@@ -27,7 +29,6 @@ Eshop is a world-tier, multidimensional, e-commerce website. Some extraterrestri
     3. Define campaigns
     4. Make a product express
     
-
 + ### Buyers
     1. Buy and receive products
 
